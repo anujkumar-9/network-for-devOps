@@ -1,0 +1,39 @@
+﻿# network-for-devOps
+t('''Networking for devOps
+network is a an infrastructure of two devices connected together for data and resource sharing like (router ,modem Nic buses cables  )
+networking : networking is the process of designing ,implementing and managing communication between those connected devices,
+
+IT Follow format in order 1 syntax 2.symantic 3,timing
+
+protocol ; -A protocol  is a set of rules that defines how data is formatted ,transmitter and received between devices /server
+.
+
+protocol categories :
+1.communication protocol 
+define how data travels .
+
+TCP (Transmission Control Protocol)
+UDP (User Datagram Protocol)
+ARP (Address Resolution Protocol)
+FTP (File Transfer Protocol)
+SMTP (Simple Mail Transfer Protocol)
+
+
+2.Network protocol :- defines encryption and authentication ;
+TLS
+,SSL
+, SSH,
+ IPsec.
+
+IP ADDRESS.
+
+
+3.Management protocol : defines network config and monitoring ; DHCP ,DNS, NTP, SNMP.
+
+
+
+IP ADDRESS.
+ipconfig
+NAT :- So when ever your divices connected privet network and searching public appliction or other things that time( NAT )
+is changed your ip addres privet to public and no one knonw your real ip adders
+ ''') 
